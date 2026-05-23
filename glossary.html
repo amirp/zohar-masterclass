@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossary</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body { background: #0f172a; color: #e2e8f0; font-family: system-ui; }
+a { color: #60a5fa; }
+</style>
+</head>
+<body class="max-w-4xl mx-auto p-8">
+<a href="index.html" class="text-sm">← Back to Course</a>
+<h1 class="text-2xl font-bold mt-4 mb-6">📖 Trading Glossary</h1>
+<input type="text" id="search" placeholder="Search terms..." class="w-full p-2 mb-4 bg-slate-800 rounded border border-slate-600" oninput="filter()">
+<div id="terms"><div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">10-Q (Quarterly Report)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">10-Year Federal Note</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">10-Year Federal Note (Treasury Note)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">10-Year Federal Note / Treasury Yield</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">10-Year Federal Note Rate (Risk-Free Rate)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">10-Year Summary</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">10-Year U.S. Federal Note</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">30-Year Viability Test</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">5-Year Average ROE</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">AAA / Aaa (Prime Rating)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Accounting Earnings</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Accounting Goodwill</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Accumulation of Shares</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Acquisition Premium</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Adjustable Dividend Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Amortization</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Annual Cash Flow Statement</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Annual Coupon Payment</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Annual Dividend</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Annual Reporting</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Asset</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Asset Allocation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Asset Bubble</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Asset Class Rotation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Asset Liquidation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Asset Transfer</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Asset Valuation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Assets</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Austerity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Average Annual Growth Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">BB / Ba (Speculative Threshold)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">BBB- / Baa3 (Investment Grade Threshold)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Balance Sheet</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bankruptcy</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bankruptcy Priority Order</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Basis Points</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Beautiful Deleveraging</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Benjamin Graham</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Berkshire Hathaway Owner's Manual</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bid-Ask Spread</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Board of Directors</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond Calculator</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond Coupon</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond Discount</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond Issuance</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond Issuer</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond Market Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond Maturity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond Premium</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond Term</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bond Yield vs. Earnings Yield Comparison</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bondholder</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Book Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Book Value (Equity Per Share)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Book Value Growth</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Book Value Growth Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Book Value Per Common Share</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Book Value Per Share</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Book Value per Share</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Boom</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Broker</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bubble</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Budget Deficit</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Buffett-Graham Quick Screen (PE × P/B ≤ 22.5)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">BuffettsBooks Yield to Call Calculator</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">BuffettsBooks.com Intrinsic Value Calculator</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Bull Market</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Buy-and-Hold Strategy</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Buyer's Market</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">C Rating</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">CEO (Chief Executive Officer)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">CFO (Chief Financial Officer)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Call Date</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Call Price</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Callability / Call Clause</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Capital Appreciation (Bonds)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Capital Expenditure (CapEx)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Capital Expenditures (CapEx)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Capital Expenditures (Capex)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Capital Gain/Loss at Maturity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Capital Gains (Bond)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Capital Gains Tax</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Capital Reinvestment</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Capitalization Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Capitalized Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Cash Flow Compounding</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Cash Flow Projection</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Cash Flow Statement</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Cash Flow from Operating Activities</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Cash Reserves</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Cash from Operating Activities</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Cash from Operations</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Central Bank</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Central Government</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Certificate of Designation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Circle of Competence</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Collateral</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Common Share</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Common Shareholders</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Common Shares Outstanding</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Common Stock</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Compound Annual Growth Rate (CAGR)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Compound Interest</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Compounding</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Consensus Earnings Estimate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Conservative Valuation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Contrarian Investing</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Corporate Account</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Corporate Bond</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Cost of Revenue</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Coupon</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Coupon Payment</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Coupon Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Coupon Yield</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Creature from Jekyll Island</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Credit</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Credit Rating</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Credit Rating Agency</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Creditworthiness</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Cumulative Preferred</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Cumulative Preferred Stock</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Current Assets</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Current Liabilities</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Current Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Current Yield</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Debt</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Debt Accumulation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Debt Burden</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Debt Management</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Debt Repayment</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Debt Restructuring</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Debt-to-Equity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Debt-to-Equity Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Debt-to-Equity Ratio (D/E)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Debt-to-Income Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Default</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Default Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Deferred Taxes</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Deflation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Deleveraging</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Demand Destruction</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Depreciation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Depression</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Diluted EPS</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Diluted Shares Outstanding</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Diluted Weighted Average Shares</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Discount Bond</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Discount Factor</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Discount Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Discounted Cash Flow (DCF)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Discounted Future Cash Flow (DFCF)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Discounted Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Distribution Dates</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend / Ongoing Income</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend Cut</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend Deferral</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend Income (received)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend Payment (outflow)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend Payout Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend Suspension</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend Sustainability</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividend Yield</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividends</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dividends Paid</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Dollar-Cost Averaging</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Duration / Time to Maturity Sensitivity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Earnings</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Earnings Forecast</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Earnings Per Share (EPS)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Earnings Yield</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Earnings Yield (P/E Reciprocal)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Earnings per Share (EPS)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Economic Goodwill</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Economic Stimulus</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Emotional Trading</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Equity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Equity Dilution</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Equity Growth</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Equity Growth Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Equity Per Share</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Excessive Debt</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Expansion</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Extended Long-Term Capital Gains</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">FOMC (Federal Open Market Committee)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Face Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Fear Cycle</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Fear and Greed Cycle</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Federal Bond</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Federal Funds Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Federal Reserve</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Federal Reserve (The Fed)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Financial Aggregator</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Financial Crisis (2008)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Financial Distress Signal</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Financial Health Screening</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Financial Highlights</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Financial Predictability</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Financial Ratios</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Financial Risk</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Financing Activities</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Fitch</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Fixed Dividend Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Fixed Income</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Flat Yield Curve</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Forward EPS</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Forward EPS Estimates</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Forward P/E</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Fractional Reserve Banking</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Free Cash Flow (FCF)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Fundamental Analysis</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Fundamental Deterioration</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Future Value Formula (FV = PV × (1 + i)^n)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Goodwill</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Government Bond</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Government Bonds</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Greed Cycle</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Gross Profit</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Growth Company</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Holding Company</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">IPO (Initial Public Offering)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">IPO Date</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">IRA (Individual Retirement Account)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Implied Annual Return</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Income Before Taxes</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Income Investing</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Income Statement</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Income Table</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Indenture</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Independent Thinking</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Indirect Taxation via Inflation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Inflation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Inflation Hedge</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Inflation Risk</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Inflation-Proof Assets</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Informed Buyer</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Instinct-Based Trading</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Intangible Assets</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Intangibles Net</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Interest Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Interest Rate Risk</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Interim (Quarterly) Cash Flow Statement</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Interim (Quarterly) Reporting</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Interim Balance Sheet</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Intrinsic Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Intrinsic Value / Book Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Intrinsic Value Calculator</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Intrinsic Value Calculator (Buffett's Books)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Intrinsic Value Calculator (BuffettsBooks.com)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Inverse Relationship (Bond Price vs. Interest Rates)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Inverse Relationship (Interest Rates and Bond/Preferred Prices)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Inverse Relationship (Interest Rates vs. Bond Prices)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Inverted Yield Curve</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Investing Activities</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Investment Grade</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Investment Risk Scale</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Investor Relations</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Issue Date</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Issuer Default Risk</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Junk Bond</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Key Ratios (10-Year Summary)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Liabilities</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Liability</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Lifeblood of the Company (Operating Cash Flow)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Limit Order</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Linear Equity Growth</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Liquidation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Liquidation Priority</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Liquidation Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Liquidity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Long-Term Capital Gains</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Long-Term Debt</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Long-Term Debt Cycle</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Long-Term Debt-to-Equity Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Long-Term Prospects</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Lost Decade</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">MSN Money</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">MSN Money 10-Year Summary</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Maintenance Capital Expenditures</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Margin of Safety</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Margin of Safety (implied)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Market Benchmark</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Market Capitalization</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Market Correction</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Market Crash</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Market Order</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Market Price</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Market Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Maturity Date</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Monetary Policy</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Money Multiplier</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Money Multiplier Formula (1 ÷ Reserve Ratio)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Money Printing (Quantitative Easing)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Money Supply</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Moody's</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Moody's Rating</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Morningstar</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Mr. Market</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Municipal Bond</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Municipal Bond (State/Local)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Net Change in Cash</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Net Income</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Net Tangible Assets</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Net Worth (Equity)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Nominal Bond Yield</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Non-Cash Charges</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Non-Cumulative Preferred</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Non-Cumulative Preferred Stock</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Non-Investment Grade</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Normal (Positive) Yield Curve</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">One Red Paperclip Experiment</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Operating Activities</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Operating Income</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Operational Subsidiary</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Opportunity Cost</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Ordinary Income Tax Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Overpaying for an Investment</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Overvalued</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Owner</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Owner's Earnings</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Panic Selling</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Par Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Par Value (Face Value)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Patience in Investing</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Per-Share Intrinsic Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Perpetual Preferred Share</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Perpetuity Growth Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Preferred Share</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Preferred Shareholders</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Preferred Shares Outstanding</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Preferred Stock</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Preferred Stock Liquidation Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Premium (above call price)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Premium Bond</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Present Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price Discovery</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price Peak</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price Valley / Market Bottom</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price vs. Value</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price-to-Book (P/B) Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price-to-Book Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price-to-Book Ratio (P/B)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price-to-Earnings (P/E) Multiple</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price-to-Earnings (P/E) Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price-to-Earnings (PE) Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price-to-Earnings Ratio (P/E)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Price-to-Earnings Ratio (PE Ratio)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Principal</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Productivity Growth</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Proportionality</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Prospectus</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Pulling Spending Forward</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Purchase Price</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Purchasing Power</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Quantitative Easing (Money Printing)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">QuantumOnline.com</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Quarterly Dividend Payment</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Real Bond Yield</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Real Return</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Real Yield Formula (Nominal Yield − Inflation Rate)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Realized Gains</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Recession</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Reflation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Reinvestment Assumption</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Reinvestment Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Reinvestment Risk</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Relative Comparison</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Reserve Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Retained Earnings</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Retained Equity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Retirement Income</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Return on Equity (ROE)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Return on Investment</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Return on Net Tangible Assets</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Reverse-Solve</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Risk Spectrum</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Risk Tolerance</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Risk vs. Reward</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Risk-Adjusted Return</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Risk-Free Benchmark</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Risk-Free Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Rule 4 – Stock Must Be Undervalued</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">S&P (Standard & Poor's)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">S&P Rating</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">SEC Filing</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Scott Fetzer Acquisition</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Screening Criteria</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Secondary Market</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Secondary Market Bond</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Security Analysis</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">See's Candy</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Self-Reinforcing Cycle</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Seller's Market</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Semi-Annual Coupon</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Semi-Annual Coupon Payment</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Semi-Annual Payment</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Sensitivity Analysis</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Share</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Share Buyback (Retirement of Stock)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Share Buyback (Stock Repurchase)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Share Buybacks</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Share Dilution</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Share Issuance</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Shareholder</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Shareholder Letter (1986)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Shareholders' Equity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Shares Outstanding</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Shares Traded</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Short-Term Capital Gains</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Short-Term Debt</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Short-Term Debt Cycle</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Short-Term Growth Rate</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Short-Term vs. Long-Term Market Behavior</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Simple Interest</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Sirius XM Radio (SIRI)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Small-Cap</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Speculative Grade</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Stability</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Stable and Understandable</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Stable and Understandable Business</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Steady-State Growth</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Stimulate the Economy</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Stock Market</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Stock Screener</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Stock Selection Framework</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Stock Volume</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Stop Order</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Supply and Demand</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Sustainable Dividend</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">TIPS (Treasury Inflation-Protected Securities)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Tangible Assets</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Tax Bracket</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Tax Drag</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Term (Bond Duration)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Term / Maturity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Term-Limited Preferred Share</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">The Intelligent Investor</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Ticker Symbol (WFC)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Total Assets</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Total Current Assets</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Total Current Liabilities</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Total Debt-to-Equity Ratio</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Total Equity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Total Liabilities</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Total Revenue</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Total Stockholders' Equity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Transaction</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Treasury Bill</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Treasury Bond</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Treasury Note</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Treasury Stock</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Two-Stage DCF Model</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">USTreasury.gov</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Ugly Deleveraging</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Understandability</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Undervalued</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Undervalued Asset</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Undervalued Stock</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Underwriter</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Underwriter's Fee</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Unrealized Gains</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Valuation</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Valuation Metrics</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Value Company</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Value Investing</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Value Trading</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Value Trap</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Value-Based Investing</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Vigilant Leaders</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Vigilant Leadership</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Volume</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Volume Spike</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Voting Machine (Benjamin Graham)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Walt Disney Company (DIS)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Warren Buffett</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Warren Buffett Market Psychology Principle</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Warren Buffett Principles</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Warren Buffett's First Rule</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Warren Buffett's Four Rules</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Warren Buffett's Rule 3</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Warren Buffett's Second Rule</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Wealth Redistribution</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Weighing Machine (Benjamin Graham)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Weighted Average Shares</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Years to Maturity</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Yield</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Yield Curve</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Yield to Call (YTC)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Yield to Maturity (YTM)</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Yield-on-Cost</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Zero Lower Bound</strong><p class="text-sm mt-1"></p></div>
+<div class="mb-3 p-3 bg-slate-800 rounded"><strong class="text-blue-300">Zero-Risk Investment</strong><p class="text-sm mt-1"></p></div>
+</div>
+<script>
+function filter() {
+  const q = document.getElementById('search').value.toLowerCase();
+  document.querySelectorAll('#terms > div').forEach(d => {
+    d.style.display = d.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>
